@@ -52,8 +52,8 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
-  gem "sqlite3", "1.4.2"
-  gem "debug", "1.5.0", platforms: %i[ mri mingw x64_mingw ]
+  gem "sqlite3", "~> 2.1"
+  gem "debug", "~> 1.5.0", platforms: %i[ mri mingw x64_mingw ]
 
 end
 
